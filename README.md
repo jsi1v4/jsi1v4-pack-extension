@@ -11,64 +11,53 @@ Open VsCode Settings with JSON file
 ```
 {
   // Workbench
-  "workbench.colorTheme": "GitHub Dark",
   "workbench.iconTheme": "material-icon-theme",
   "workbench.startupEditor": "none",
-  // Window
-  "window.menuBarVisibility": "toggle",
-  "window.titleBarStyle": "custom",
-  "window.enableMenuBarMnemonics": false,
-  "window.dialogStyle": "custom",
-  "window.density.editorTabHeight": "compact",
   // "window.zoomLevel": 1.2,
-  // Editor
-  "editor.codeActionsOnSave": {
-    "source.organizeImports": "always"
-  },
   "editor.cursorBlinking": "blink",
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.cursorStyle": "line",
-  "editor.fontSize": 16,
+  "editor.fontSize": 18,
   "editor.formatOnPaste": false,
   "editor.formatOnType": false,
   "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "modifications",
   "editor.minimap.enabled": true,
   "editor.renderWhitespace": "all",
   "editor.tabCompletion": "on",
   "editor.tabSize": 2,
-  "editor.wordWrap": "off",
+  "editor.wordWrap": "wordWrapColumn",
   "editor.dragAndDrop": false,
   "editor.fontFamily": "'Cantarell Regular', monospace",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.hover.delay": 1500,
-  "editor.bracketPairColorization.enabled": true,
-  "editor.guides.bracketPairs": "active",
-  "diffEditor.ignoreTrimWhitespace": false,
-  "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
+  // "editor.codeActionsOnSave": {
+  //   "source.organizeImports": "never",
+  //   "source.fixAll": "never",
+  //   "source.fixAll.eslint": false
+  // },
   // Terminal
   "terminal.integrated.cursorBlinking": true,
   "terminal.integrated.cursorStyle": "line",
   "terminal.integrated.drawBoldTextInBrightColors": false,
   "terminal.integrated.fontFamily": "monospace",
-  // Files
-  "files.trimTrailingWhitespace": true,
-  "files.trimFinalNewlines": true,
-  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": false,
+  "files.insertFinalNewline": false,
+  "files.trimTrailingWhitespace": false,
   "files.exclude": {
     "**/.git": true,
     "**/.DS_Store": true
   },
-  "files.associations": {
-    ".env": "plaintext"
-  },
   "files.hotExit": "onExit",
-  "files.defaultLanguage": "js",
+  "files.defaultLanguage": "json",
   "files.watcherExclude": {
     "**/.git/objects/**": true,
     "**/.git/subtree-cache/**": true,
     "**/node_modules/*/**": true
+  },
+  "files.associations": {
+    "*.env": "plaintext",
+    "*.py": "python"
   },
   // Explorer
   "explorer.confirmDelete": false,
@@ -77,11 +66,64 @@ Open VsCode Settings with JSON file
   // Git
   "git.autofetch": true,
   "git.confirmSync": false,
-  "git.openRepositoryInParentFolders": "never",
   // Extensions
   "prettier.trailingComma": "none",
   "prettier.endOfLine": "auto",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "diffEditor.maxComputationTime": 0,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "eslint.options": {
+    "extensions": [".js", ".jsx", ".md", ".mdx", ".ts", ".tsx"]
+  },
+  "eslint.validate": [
+    "markdown",
+    "mdx",
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "git.openRepositoryInParentFolders": "never",
   "redhat.telemetry.enabled": false,
-  "javascript.updateImportsOnFileMove.enabled": "always"
+  "diffEditor.ignoreTrimWhitespace": false,
+  "workbench.colorTheme": "GitHub Dark",
+  "emmet.excludeLanguages": ["typescriptreact"],
+  "[sql]": {
+    "editor.wordWrapColumn": 150,
+    "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode"
+  },
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.svg": "default",
+    "*.md": "markdown-preview-enhanced"
+  },
+  "workbench.editor.empty.hint": "hidden",
+  "[xml]": {
+    "editor.defaultFormatter": "redhat.vscode-xml"
+  },
+  "terminal.integrated.enableFileLinks": "off",
+  "terminal.integrated.enablePersistentSessions": false,
+  "terminal.integrated.hideOnStartup": "always",
+  "terminal.integrated.scrollback": 100000,
+  "workbench.editor.pinnedTabSizing": "compact",
+  "extensions.ignoreRecommendations": true,
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": false,
+  },
+  "terminal.integrated.initialHint": false,
+  "java.autobuild.enabled": false,
+  "java.configuration.updateBuildConfiguration": "disabled",
+  "chat.viewSessions.enabled": true,
+  "chat.agent.enabled": true,
+  "chat.agentsControl.enabled": "compact",
+  "chat.viewSessions.orientation": "stacked",
+  "chat.persistentProgressVerbosity": "conversation",
+  "chat.agentSessions.showExternal": "last30Days",
+  "chat.agentsWindowBanner.enabled": false
 }
+
 ```
